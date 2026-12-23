@@ -156,12 +156,12 @@ export function Footer() {
             © {new Date().getFullYear()}, Cebeci İş Makineleri. Powered
             by{' '}
             <a
-              href="https://birbucukadanaformula.com/"
+              href="https://birbucukadanatemren.com/"
               target="_blank"
               rel="noopener noreferrer"
               className={styles.creditLink}
             >
-              1.5 Adana Formula Student
+              1.5 Adana Temren
             </a>
           </p>
         </div>
